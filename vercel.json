@@ -1,12 +1,5 @@
 {
-  "outputDirectory": ".",
+  "outputDirectory": "public",
   "cleanUrls": false,
-  "trailingSlash": false,
-  "routes": [
-    { "src": "/css/(.*)", "headers": { "content-type": "text/css; charset=utf-8" } },
-    { "src": "/js/(.*)", "headers": { "content-type": "application/javascript; charset=utf-8" } },
-    { "src": "/fonts/(.*)", "headers": { "content-type": "font/woff2" } },
-    { "src": "/vendor/(.*)", "headers": { "content-type": "application/javascript" } },
-    { "src": "/(.*)", "status": 200, "dest": "/index.html" }
-  ]
+  "trailingSlash": false
 }
